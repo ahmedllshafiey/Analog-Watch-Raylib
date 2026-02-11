@@ -1,4 +1,4 @@
-# Analog Clock (raylib + C)
+# Analog Clock
 
 A simple analog clock made in **C** using **raylib**.  
 It displays the current system time with hour, minute, and second hands.
